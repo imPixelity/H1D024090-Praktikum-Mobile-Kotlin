@@ -7,6 +7,8 @@ Shift Akhir: G
 
 ## Pertemuan 1
 
+![](./doksli/pert1.00.jpeg)
+
 ![](./doksli/pert1.0.jpeg)
 
 ## Pertemuan 2
