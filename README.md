@@ -7,8 +7,6 @@ Shift Akhir: G
 
 ## Pertemuan 1
 
-![](./doksli/pert1.00.jpeg)
-
 ![](./doksli/pert1.0.jpeg)
 
 ## Pertemuan 2
@@ -26,3 +24,15 @@ Shift Akhir: G
 ![](./doksli/pert3.0.jpeg)
 
 ![](./doksli/pert3.1.jpeg)
+
+## Pertemuan 4
+
+![](./doksli/pert4.0.jpeg)
+
+![](./doksli/pert4.1.jpeg)
+
+![](./doksli/pert4.2.jpeg)
+
+![](./doksli/pert4.3.jpeg)
+
+![](./doksli/pert4.4.jpeg)
