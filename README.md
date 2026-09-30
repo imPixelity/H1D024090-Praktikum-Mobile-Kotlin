@@ -36,3 +36,9 @@ Shift Akhir: G
 ![](./doksli/pert4.3.jpeg)
 
 ![](./doksli/pert4.4.jpeg)
+
+## Pertemuan 5
+
+![](./doksli/pert5.0.jpeg)
+
+![](./doksli/pert5.1.jpeg)
